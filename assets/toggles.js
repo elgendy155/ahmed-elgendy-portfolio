@@ -27,7 +27,7 @@
     "HR or recruiter": "الموارد البشرية أو التوظيف",
     "Start with My reasoning in each case. That is the part I would defend in an interview.": "ابدأ بـ<a href=\"kamikaze.html#reasoning-h\"><em>تفكيري</em></a> في كل حالة. هذا هو الجزء الذي أدافع عنه في المقابلة.",
     "Read the Evidence block. Spend, outcome, and what the number actually measures.": "اقرأ قسم <a href=\"kamikaze.html#evidence-h\"><em>الأدلة</em></a>. الإنفاق والنتيجة وما يقيسه الرقم فعلًا.",
-    "The CV is two pages and the summary above is one screen. Nothing here needs a second visit.": "<a href=\"assets/AhmedElgendy_JuniorMediaBuyer_General_2026-12-06_CV_v04.pdf\" download>السيرة الذاتية</a> صفحتان والملخص أعلاه شاشة واحدة. لا شيء هنا يحتاج زيارة ثانية.",
+    "The CV is two pages and the summary above is one screen. Nothing here needs a second visit.": "<a href=\"assets/AhmedElgendy_JuniorMediaBuyer_General_2026-12-06_CV_v05.pdf\" download>السيرة الذاتية</a> صفحتان والملخص أعلاه شاشة واحدة. لا شيء هنا يحتاج زيارة ثانية.",
     "Skills": "المهارات",
     "What I am not claiming": "ما لا أدّعيه",
     "Context": "السياق",
